@@ -22,7 +22,7 @@ Foram utilizadas as seguintes `APIs`:
 Tela de entrada da aplicação, responsável por iniciar o fluxo de navegação.
 
 <p align="center">
-  <img width="280" src="https://github.com/user-attachments/assets/812f39c8-3043-436a-8146-0f1b9979649a" />
+  <img width="280" src="https://github.com/user-attachments/assets/f9e9d2e1-b0df-4bb1-8296-35f2270d3092" />
 </p>
 
 ### Home Page
@@ -30,10 +30,10 @@ Tela de entrada da aplicação, responsável por iniciar o fluxo de navegação.
 Tela principal da aplicação onde podemos escolher entre diferentes fluxos de navegação.
 
 Funcionalidades:
-- `BottomNavigationBar` - responsável por controlar a navegação entre as principais seções da aplicação. Podendo navegar entre as abas **Home**, **Explorer**, **Earth real-time** ou **Gallery**
+- `BottomNavigationBar` - responsável por controlar a navegação entre as principais seções da aplicação. Podendo navegar entre as abas **Home**, **Explorer**, **Earth Real-Time** ou **Gallery**
 
 <p align="center">
-  <img width="280" src="https://github.com/user-attachments/assets/546d97e6-c7a5-4c87-8cab-7f3e2ca7f410" />
+  <img width="280" src="https://github.com/user-attachments/assets/8001daf4-2239-4710-a65d-c291792c5de6" />
 </p>
 
 ### Home Content
@@ -45,9 +45,9 @@ Funcionalidades:
 - Ao fim da página, na seção **Credits** possui um botão responsável por direcionar para a página **CreditsPage**.
 
 <p align="center">
-  <img width="280" src="https://github.com/user-attachments/assets/f621d2ed-109e-4256-856f-9c7663de5b51" />
-  <img width="280" src="https://github.com/user-attachments/assets/eca08a1d-c852-4db9-9dcf-2c7dbde8bca2" />
-  <img width="280" src="https://github.com/user-attachments/assets/e126f87b-de38-492b-a844-9252b66af5f6" />
+  <img width="280" src="https://github.com/user-attachments/assets/5185b532-c186-4946-8894-12c90e64a504" />
+  <img width="280" src="https://github.com/user-attachments/assets/fbcf467a-4566-41a0-bb05-8a15801cd614" />
+  <img width="280" src="https://github.com/user-attachments/assets/7ae06f4d-1157-476b-b4b1-f4ccd24e99e2" />
 </p>
 
 ### Explorer Page
@@ -59,8 +59,8 @@ Conteúdo principal da aba **Explorer**, responsável por organizar as principai
 - `Discover` - Realiza uma busca aleatória e direciona o usuário para a página **GalleryExplorerPage**
 
 <p align="center">
-  <img width="280" src="https://github.com/user-attachments/assets/8fe91528-eba4-4b4e-b270-1e47b2906473" />
-  <img width="280" src="https://github.com/user-attachments/assets/4daf76f6-8ebd-47d9-8817-7d5f927b0453" />
+  <img width="280" src="https://github.com/user-attachments/assets/9b04b22f-bdd2-4f16-8d6f-8ad51463f102" />
+  <img width="280" src="https://github.com/user-attachments/assets/818e5d47-51fa-4817-ab4d-80256ae8d83a" />
 </p>
 
 ### Earth Real-Time Page
@@ -73,11 +73,11 @@ Funcionalidades:
 - Consumo da API **EPIC**.
 - Exibição de imagens mais recentes do planeta Terra.
 - Exibição de metadados, como coordenadas, data e hora do registro.
-- `Paginação`: Navegação entre os registro mais recentes e mais antigos através dos botões **Previous** e **Next**.
+- `Paginação`: Navegação entre os registros mais recentes e mais antigos através dos botões **Previous** e **Next**.
 
 <p align="center">
-  <img width="280" src="https://github.com/user-attachments/assets/64dbefd6-71df-43b7-85e8-8fa14f302e25" />
-  <img width="280" src="https://github.com/user-attachments/assets/eebbbb7f-6d4e-4417-83f1-d288ed2527ba" />
+  <img width="280" src="https://github.com/user-attachments/assets/214974c6-0708-418b-8032-653a1764e5ef" />
+  <img width="280" src="https://github.com/user-attachments/assets/976e9752-dfa9-4823-bb59-6a0757514c5d" />
 </p>
 
 #### Validações e Estados
@@ -86,8 +86,8 @@ Funcionalidades:
 - Botão de `Refresh` para fazer uma nova requisição.
 
 <p align="center">
-  <img width="280" src="https://github.com/user-attachments/assets/64ef1ac2-72ac-434b-a142-f6b8636d9000" />
-  <img width="280" src="https://github.com/user-attachments/assets/c149e213-10f9-4f9d-8845-f5ac125f4718" />
+  <img width="280" src="https://github.com/user-attachments/assets/bc58806c-82a6-4798-8483-2d445711373e" />
+  <img width="280" src="https://github.com/user-attachments/assets/1a28cb8b-e6b3-4efe-84c3-58ff78816a55" />
 </p>
 
 ### Gallery
@@ -108,9 +108,8 @@ Funcionalidades:
 - `Paginação`: Navegação entre as páginas da galeria através dos botões **Previous** e **Next**.
 
 <p align="center">
-  <img width="280" src="https://github.com/user-attachments/assets/936d4be9-ae14-4c82-b8c4-3ee731bc0acc" />
-  <img width="280" src="https://github.com/user-attachments/assets/8286957e-0406-4b9f-ba9e-cd505b471862" />
-  <img width="280" src="https://github.com/user-attachments/assets/34bcd2d9-7971-4d21-b65c-67c65a1aca43" />
+  <img width="280" src="https://github.com/user-attachments/assets/a6348b60-28e8-470c-a64e-15530dc94e67" />
+  <img width="280" src="https://github.com/user-attachments/assets/d241b7a4-6675-4eb9-b8cc-1a41a02f9996" />
 </p>
 
 #### Validações e Estados
@@ -119,7 +118,7 @@ Funcionalidades:
 - Botão de `Refresh` para fazer uma nova requisição.
 
 <p align="center">
-  <img width="280" src="https://github.com/user-attachments/assets/2f229ac1-5b2e-4196-8472-b442c3639bdb" />
+  <img width="280" src="https://github.com/user-attachments/assets/b3226617-e005-44e0-8310-ede6b38188f8" />
 </p>
 
 ### Gallery Explorer Page
@@ -132,8 +131,8 @@ Funcionalidades:
 - `Paginação`: Navegação entre as páginas da galeria através dos botões **Previous** e **Next**.
 
 <p align="center">
-  <img width="280" src="https://github.com/user-attachments/assets/7844d4a4-acc9-45de-834f-1c514a39fb95" />
-  <img width="280" src="https://github.com/user-attachments/assets/4f05c974-581b-4355-b8a0-65a18dd664ac" />
+  <img width="280" src="https://github.com/user-attachments/assets/7d6a6fa8-a4d9-4008-b681-2769e55d8367" />
+  <img width="280" src="https://github.com/user-attachments/assets/b89bd9da-2018-4a46-8847-9341d5d34915" />
 </p>
 
 #### Validações e Estados
@@ -142,8 +141,8 @@ Funcionalidades:
 - Botão de `Refresh` para fazer uma nova requisição.
 
 <p align="center">
-  <img width="280" src="https://github.com/user-attachments/assets/03657738-7fd9-4dcc-8ed7-bc283e494b66" />
-  <img width="280" src="https://github.com/user-attachments/assets/3fa45f43-d2da-489c-997f-4596fd8654d2" />
+  <img width="280" src="https://github.com/user-attachments/assets/595ac28a-16ac-43e0-85e6-9869aaa94a1a" />
+  <img width="280" src="https://github.com/user-attachments/assets/6672dd88-9364-478c-ba6d-528bdd5e73b8" />
 </p>
 
 ### Image of Day Page
@@ -158,8 +157,8 @@ Funcionalidades:
 - `Discover new Images` - Botão responsável por direcionar para a página **OtherImageOfDayPage** onde podemos visualizar registros fotográficos de datas anteriores.
 
 <p align="center">
-  <img width="280" src="https://github.com/user-attachments/assets/7cae4b57-292f-4363-b1c8-ad30569c6400" />
-  <img width="280" src="https://github.com/user-attachments/assets/5a8a0c51-aa40-43a2-a24e-858bc6e780fe" />
+  <img width="280" src="https://github.com/user-attachments/assets/4c1b4ba0-8daa-448b-885f-d1378a85a6ea" />
+  <img width="280" src="https://github.com/user-attachments/assets/b2214e73-0cdf-4f2b-a800-178f47d97823" />
 </p>
 
 #### Validações e Estados
@@ -168,8 +167,8 @@ Funcionalidades:
 - Botão de `Refresh` para fazer uma nova requisição.
 
 <p align="center">
-  <img width="280" src="https://github.com/user-attachments/assets/f2dfece9-38b5-4d45-b770-e93630a89faa" />
-  <img width="280" src="https://github.com/user-attachments/assets/9e046e82-bb23-4f3e-a8de-e408392bb9f6" />
+  <img width="280" src="https://github.com/user-attachments/assets/def2c3ff-c675-432f-aa82-f952c0639c77" />
+  <img width="280" src="https://github.com/user-attachments/assets/83931321-024f-49ef-b46d-228dd1a22780" />
 </p>
 
 ### Other Image of Day Page
@@ -182,8 +181,8 @@ Funcionalidades:
 - `Refresh` - Botão responsável por gerar uma data aleatória e buscar um novo registro de acordo com essa data.
 
 <p align="center">
-  <img width="280" src="https://github.com/user-attachments/assets/6497db69-e630-4a79-a256-6adde4086207" />
-  <img width="280" src="https://github.com/user-attachments/assets/7575b9a8-9823-404b-a7b3-aabcb7e84410" />
+  <img width="280" src="https://github.com/user-attachments/assets/a5894ba2-eb01-4e99-9777-8b1a79dad507" />
+  <img width="280" src="https://github.com/user-attachments/assets/5a6e9156-c72e-4eac-b8b8-cb6210300f2e" />
 </p>
 
 ### Credits Page
@@ -191,8 +190,8 @@ Funcionalidades:
 Página criada com o objetivo de atribuir os devidos créditos aos artistas das fotografias e às licenças dos ícones utilizados durante o desenvolvimento da aplicação.
 
 <p align="center">
-  <img width="280" src="https://github.com/user-attachments/assets/bc6b1807-3dfa-4b4d-bd94-56b4c9a60f6c" />
-  <img width="280" src="https://github.com/user-attachments/assets/80f8288b-916f-43e9-9cba-143b952c1c95" />
+  <img width="280" src="https://github.com/user-attachments/assets/3c5cbd00-8823-49ea-9437-41719f8ce3b4" />
+  <img width="280" src="https://github.com/user-attachments/assets/e995c92c-76ac-4754-b43c-690536074268" />
 </p>
 
 ## 📂 Estrutura do Projeto
